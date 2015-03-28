@@ -7,6 +7,7 @@
 ### Matlab hotfixes
 
 Parallel computing toolbox will have an error on some OSX releases:
+    
     Error using findResource (line 133)
     Java exception occurred:
     java.lang.NullPointerException
@@ -14,4 +15,3 @@ Parallel computing toolbox will have an error on some OSX releases:
         at java.util.logging.Logger.getLogger(Logger.java:321)
 
 http://stackoverflow.com/questions/24564988/error-using-matlabpool-undefined-function-distcomp-fileserializer
-
