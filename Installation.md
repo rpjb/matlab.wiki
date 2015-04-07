@@ -1,13 +1,13 @@
-## Requirements
+### Requirements
 * Has been tested on Mac and PC only.
 * Matlab 2010 and more recent
 * Fiji
 
-## Instructions
+### Instructions
 After cloning the repository, add the main folder to the Matlab path (including subfolders).
 
 
-### Java fixes
+#### Java fixes
 The virtual memory allocated to ImageJ must be increased. On PCs, as an administrator, run Matlab. Create a java.opts file in the Matlab bin (e.g. C:\Program Files\MATLAB\R2010a\bin\win64\java.opts). In most cases, the Java.opts file contains the following line:
 
     -Xmx256m
@@ -15,7 +15,7 @@ The virtual memory allocated to ImageJ must be increased. On PCs, as an administ
 http://www.mathworks.com/matlabcentral/answers/92813-how-do-i-increase-the-heap-space-for-the-java-vm-in-matlab-6-0-r12-and-later-versions
 
 
-### Matlab hotfixes
+#### Matlab hotfixes
 
 Parallel computing toolbox will have an error on some OSX releases:
     
