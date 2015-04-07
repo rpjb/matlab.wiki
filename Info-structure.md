@@ -1,4 +1,4 @@
-Below is the information stored for each stack.
+AlignGUI saves information from the stacks in a matlab structure called info.mat as it processing the data. Below is the information stored for each stack.
 
     version
     type
