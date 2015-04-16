@@ -1,3 +1,5 @@
+### Structure
+
 AlignGUI saves information from the stacks in a matlab structure called info.mat as it processing the data. Below is the information stored for each stack.
 
     version
@@ -13,9 +15,32 @@ AlignGUI saves information from the stacks in a matlab structure called info.mat
       method
       tform
 
+### Description    
+
+    version
+      0.11, set during invocation of GrabImgType (after clicking alignment).
+      0.4, set after alignment.
+    type
+      set during invocation of GrabImgType (after clicking alignment).
+    img.period
+      set during invocation of getframeperiod/getepiframeperiod/getolympusframeperiod (after clicking alignment).
+    img.stackdepth
+      set during invocation of getolympusstackdepth (after clicking alignment).    
+    img.max_projection
+      
+    img.width
+    
+    img.height
+
+    align.date
+      set after alignment.
+    align.method
+      set after alignment.    
+    align.tform
+      set after alignment.
+
 
 info.align.tform has several features.
 for "turboreg_translation" it is simply a 2d matrix.
-
 
 
