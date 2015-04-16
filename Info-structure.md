@@ -27,11 +27,11 @@ AlignGUI saves information from the stacks in a matlab structure called info.mat
     img.stackdepth
       set during invocation of getolympusstackdepth (after clicking alignment).    
     img.max_projection
-      
+      set during update_info
     img.width
-    
+      set during update info
     img.height
-
+      set during update info
     align.date
       set after alignment.
     align.method
