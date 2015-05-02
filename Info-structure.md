@@ -20,6 +20,7 @@ AlignGUI saves information from the stacks in a matlab structure called info.mat
     version
       0.11, set during invocation of GrabImgType (after clicking alignment).
       0.4, set after alignment.
+      0.5, set after update_info.
     type
       set during invocation of GrabImgType (after clicking alignment).
     img.period
