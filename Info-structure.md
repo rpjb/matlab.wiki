@@ -10,10 +10,12 @@ AlignGUI saves information from the stacks in a matlab structure called info.mat
       max_projection
       width
       height
+      frames
     align
       date
       method
       tform
+      referenceimage
     cells
       datesaved
       numcells
