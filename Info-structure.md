@@ -14,6 +14,13 @@ AlignGUI saves information from the stacks in a matlab structure called info.mat
       date
       method
       tform
+    cells
+      datesaved
+      numcells
+      cellcontours
+      celltraces
+      celltrace
+
 
 ### Description    
 
