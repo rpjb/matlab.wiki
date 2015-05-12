@@ -16,13 +16,19 @@ AlignGUI saves information from the stacks in a matlab structure called info.mat
       method
       tform
       referenceimage
+    metadata
+      isstack
+      manualcheck
     cells
       datesaved
       numcells
       cellcontours
       celltraces
       celltrace
-
+    stim
+      types
+      onsets
+      duration
 
 ### Description    
 
@@ -30,6 +36,7 @@ AlignGUI saves information from the stacks in a matlab structure called info.mat
       0.11, set during invocation of GrabImgType (after clicking alignment).
       0.4, set after alignment.
       0.5, set after update_info.
+      0.55 set after plotting cells.
     type
       set during invocation of GrabImgType (after clicking alignment).
     img.period
