@@ -1,3 +1,9 @@
+#### Image Stabilizer plugin 
+This needs to be manually installed, as it does not come with the Fiji.app installation
+    Fiji.app/Plugins
+      Image_Stabilizer.class
+      Image_Stabilizer.java
+
 #### Storage location of required macros
     Fiji.app/Plugins/Macros
       Turboreg_prep.txt
