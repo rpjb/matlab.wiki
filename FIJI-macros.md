@@ -1,5 +1,7 @@
 #### Image Stabilizer plugin 
-This needs to be manually installed, as it does not come with the Fiji.app installation
+This needs to be manually installed, as it does not come with the Fiji.app installation.  The relevant files can be downloaded from: http://fiji.sc/Image_Stabilizer
+
+
     Fiji.app/Plugins
       Image_Stabilizer.class
       Image_Stabilizer.java
